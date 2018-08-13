@@ -2,6 +2,8 @@ Screenshots and workflow
 
 The following screenshot show a (potential) workflow throughout the app. More features and workflows to follow.
 
+[[Landing page](#landing-page)]
+
 #### Landing page
 <img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/01_LandingPage.png" alt="Landing page" height="400"/>
 
