@@ -7,6 +7,7 @@ The following screenshot show a (potential) workflow throughout the app. More fe
 
 #### Landing page
 <img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/01_LandingPage.png" alt="Landing page" height="400"/>
+This is what you will see after the first start of the *DartsViewerApp*. The main options to select are either a region where the DSAB organizes leagues or a favorite league or team for quick access. The three dots at the top will bring you to the options menu.
 
 #### Menu options
 <img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/02_MenuOptions.png" alt="Menu options" height="400"/>
