@@ -54,6 +54,8 @@ When selecting a league its data will be loaded from the DSAB server. This step 
 ### League details
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/10_LeagueOverviewFull.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/10_LeagueOverviewFull.png" alt="League details" height="400"/></a>
 
+The detailed overview of a league offers multiple options. (TODO)
+
 ### League favorite
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/11_LeagueFavorite.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/11_LeagueFavorite.png" alt="League favorite" height="400"/></a>
 
