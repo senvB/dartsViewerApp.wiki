@@ -2,21 +2,36 @@ Screenshots and workflow
 
 The following screenshot show a (potential) workflow throughout the app. More features and workflows to follow.
 
-[[Landing page](#landing-page)]  [[Region selection](#region-selection)]  [[Season overview](#landing-page)]
-[[League overview](#league-overview)]  [[League details](#league-details)]  [[Team overview](#team-overview)]
+[[Landing page](#landing-page)] [[Menu options](#menu-options)] [[Info Screen](#info-screen)] [[Region selection](#region-selection)] [[Selected region](#selected-region)] [[Berlin region overview](#berlin-region-overview)] [[Season overview](#season-overview)] [[League overview](#league-overview)] [[Loading league data](#loading-league-data)] [[League details](#league-details)]  [[Team overview](#team-overview)]
 [[Team address](#team-address)]  [[Favorite overview](#favorite-overview)]
 
 #### Landing page
 <img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/01_LandingPage.png" alt="Landing page" height="400"/>
 
+#### Menu options
+<img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/02_MenuOptions.png" alt="Menu options" height="400"/>
+
+#### Info screen
+<img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/03_InfoScreen.png" alt="Info screen" height="400"/>
+
 #### Region selection
 <img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/04_RegionSelection.png" alt="Region selection" height="400"/>
+
+#### Selected region
+<img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/05_SelectedRegion.png" alt="Selected region" height="400"/>
+
+#### Berlin region overview
+<img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/06_BerlinOverview.png" alt="Berlin region overview" height="400"/>
 
 #### Season overview
 <img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/07_BerlinSeasonOverview.png" alt="Season overview" height="400"/>
 
 #### League overview
 <img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/08_BerlinLeagueOverview.png" alt="League overview" height="400"/>
+
+#### Loading league data
+<img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/09_LoadingLeagueDataScreenshot.png" alt="Loading league data" height="400"/>
+<img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/09_LoadingLeagueDataAnimated.gif" alt="Loading league data (animated)" height="400"/>
 
 #### League details
 <img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/10_LeagueOverviewFull.png" alt="League details" height="400"/>
