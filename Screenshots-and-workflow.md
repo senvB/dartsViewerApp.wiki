@@ -6,7 +6,7 @@ The following screenshot show a (potential) workflow throughout the app. More fe
 [[League matches](#league-matches)] [[League overview - home matches](#league-overview---home-matches)] [[League overview - away matches](#league-overview---away-matches)] [[League overview - first half matches](#league-overview---first-half-matches)] [[League overview - second half matches](#league-overview---second-half-matches)] [[Team overview 1](#team-overview-1)] [[Team overview 2](#team-overview-2)] [[Team favorite](#team-favorite)] [[Team address](#team-address)] [[Favorite overview](#favorite-overview)] [[Option clear cache](#option-clear-cache)] [[Cache cleared](#cache-cleared)]
 
 #### Landing page
-<img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/01_LandingPage.png" alt="Landing page" height="400"/>
+<a href="https://github.com/senvB/dartsViewerApp/blob/master/images/01_LandingPage.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/01_LandingPage.png" alt="Landing page" height="400"/></a>
 
 This is what you will see after the first start of the *DartsViewerApp*. The main options to select are either a region where the DSAB organizes leagues or a favorite league or team for quick access. The three dots at the top will bring you to the options menu.
 
