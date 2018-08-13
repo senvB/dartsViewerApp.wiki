@@ -3,7 +3,7 @@ Screenshots and workflow
 The following screenshot show a (potential) workflow throughout the app. More features and workflows to follow.
 
 #### Landing page
-<img src = "images/01_LandingPage.png" alt="Landing page" height="400"/>
+<img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/01_LandingPage.png" alt="Landing page" height="400"/>
 
 #### Region selection
 <img src = "images/04_RegionSelection.png" alt="Region selection" height="400"/>
