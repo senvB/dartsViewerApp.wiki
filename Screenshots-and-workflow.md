@@ -2,7 +2,7 @@ Screenshots and workflow
 
 The following screenshot show a (potential) workflow throughout the app. More features and workflows to follow.
 
-[[Landing page](#landing-page)] [[Menu options](#menu-options)] [[Info Screen](#info-screen)] [[Region selection](#region-selection)] [[Selected region](#selected-region)] [[Berlin region overview](#berlin-region-overview)] [[Season overview](#season-overview)] [[League overview](#league-overview)] [[Loading league data](#loading-league-data)] [[League overview](#league-overview)] [[League favorite](#league-favorite)] [[League player](#league-player)]
+[[Landing page](#landing-page)] [[Menu options](#menu-options)] [[Info Screen](#info-screen)] [[State selection](#state-selection)] [[Selected region](#selected-state)] [[Berlin state overview](#berlin-state-overview)] [[Season overview](#season-overview)] [[League overview](#league-overview)] [[Loading league data](#loading-league-data)] [[League overview](#league-overview)] [[League favorite](#league-favorite)] [[League player](#league-player)]
 [[League matches](#league-matches)] [[League overview - home matches](#league-overview---home-matches)] [[League overview - away matches](#league-overview---away-matches)] [[League overview - first half matches](#league-overview---first-half-matches)] [[League overview - second half matches](#league-overview---second-half-matches)] [[Team overview 1](#team-overview-1)] [[Team overview 2](#team-overview-2)] [[Team favorite](#team-favorite)] [[Team address](#team-address)] [[Favorite overview](#favorite-overview)] [[Option clear cache](#option-clear-cache)] [[Cache cleared](#cache-cleared)]
 
 ### Landing page
@@ -13,27 +13,43 @@ This is what you will see after the first start of the *DartsViewerApp*. The mai
 ### Menu options
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/02_MenuOptions.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/02_MenuOptions.png" alt="Menu options" height="400"/></a>
 
+The options menu offers you additional options (including clearing the internal cache), getting some infos about the app and its version and also to send feedback using your email app.
+
 ### Info screen
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/03_InfoScreen.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/03_InfoScreen.png" alt="Info screen" height="400"/></a>
 
-### Region selection
-<a href="https://github.com/senvB/dartsViewerApp/blob/master/images/04_RegionSelection.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/04_RegionSelection.png" alt="Region selection" height="400"/></a>
+When you selected to see more info abou the app you will see a screen telling you the current version of the app and its website to get more info from and about the author.
 
-### Selected region
-<a href="https://github.com/senvB/dartsViewerApp/blob/master/images/05_SelectedRegion.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/05_SelectedRegion.png" alt="Selected region" height="400"/></a>
+### State selection
+<a href="https://github.com/senvB/dartsViewerApp/blob/master/images/04_RegionSelection.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/04_RegionSelection.png" alt="State selection" height="400"/></a>
 
-### Berlin region overview
-<a href="https://github.com/senvB/dartsViewerApp/blob/master/images/06_BerlinOverview.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/06_BerlinOverview.png" alt="Berlin region overview" height="400"/></a>
+Back to the landing page, you can select a state where you would like to see additional info for. The states are organized according to the German federal states.
+
+### Selected state
+<a href="https://github.com/senvB/dartsViewerApp/blob/master/images/05_SelectedRegion.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/05_SelectedRegion.png" alt="Selected state" height="400"/></a>
+
+After selecting a region just press ok and you can ger more info. In this workflow I will use Berlin as an example.
+
+### Berlin state overview
+<a href="https://github.com/senvB/dartsViewerApp/blob/master/images/06_BerlinOverview.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/06_BerlinOverview.png" alt="Berlin state overview" height="400"/></a>
+
+The state Berlin offers only a single region. Other states offer more regions depending on the number of leagues which are organized.
 
 ### Season overview
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/07_BerlinSeasonOverview.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/07_BerlinSeasonOverview.png" alt="Season overview" height="400"/></a>
 
+After pressing the single region Berlin all available seasons are listed. This overview includes regions in the past as well a seasons which are close to start. The offical name and also the period where a season was/will be played is mentioned.
+
 ### League overview
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/08_BerlinLeagueOverview.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/08_BerlinLeagueOverview.png" alt="League overview" height="400"/></a>
+
+In this workflow I selected "1. Halbjahr 2018" (first half 2018). The screen now shows all leagues which were played during this season. All levels which fall into the DSAB responsibility are listed here. Leagues are also differentiated according to the day of the week where the matches usually take place.
 
 ### Loading league data
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/09_LoadingLeagueDataScreenshot.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/09_LoadingLeagueDataScreenshot.png" alt="Loading league data" height="400"/></a>
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/09_LoadingLeagueDataAnimated.gif"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/09_LoadingLeagueDataAnimated.gif" alt="Loading league data (animated)" height="400"/></a>
+
+When selecting a league its data will be loaded from the DSAB server. This step consists of multiple steps and may take some time. This step also highly depends on the availability of the data. In case the DSAB website (or internal database) is not reachable or responding too slow errors may occur in the app. A successful loading of all information will result in the league details overview.
 
 ### League details
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/10_LeagueOverviewFull.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/10_LeagueOverviewFull.png" alt="League details" height="400"/></a>
