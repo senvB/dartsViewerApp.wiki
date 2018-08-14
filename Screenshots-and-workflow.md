@@ -94,20 +94,37 @@ Clicking on the "Rückrunde" (second half) button will show the ranking taking o
 ### Team overview 1
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/18_TeamOverview1.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/18_TeamOverview1.png" alt="Team overview 1" height="400"/></a>
 
+Each team name is underlined indicating that a click on the team name is presenting more information the team. This includes the team name and the name of the venue where the team plays its home matches. The address of the venue is provided as well as the captain and the phone number to contact the team or the venue.
+
+Below the general information all matches which this team is playing are listed. Again if the match still needs to be played the date and start time are shown. In case the match is already played the result is available.
+
+
 ### Team overview 2
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/19_TeamOverview2.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/19_TeamOverview2.png" alt="Team overview 2" height="400"/></a>
+
+Scrolling down on the team screen will bring you to the overview of the players which are active for this team. The players are ordered according to their ranking in the overall league.
 
 ### Team favorite
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/20_TeamFavorite.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/20_TeamFavorite.png" alt="Team favorite" height="400"/></a>
 
+Again a star can mark the team as a favorite. If activated the team can be selected on the landing page to directly jump to this team overview.
+
 ### Team address
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/21_TeamAddress.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/21_TeamAddress.png" alt="Team address" height="400"/></a>
+
+If an address is given then a click on "Spielort" (address of the venue) brings you to a digital map showing the location of the venue. This can be useful to find out where is the next public transport or where do I need to turn next while on travel.
 
 ### Favorite overview
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/22_FavoriteOverview.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/22_FavoriteOverview.png" alt="Favorite overview" height="400"/></a>
 
+If you have clicked on a league or team favorite those are listed in a dropdown list on the landing page. Select one and clock OK to directly jump to the league or team.
+
 ### Option clear case
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/23_OptionClearCache.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/23_OptionClearCache.png" alt="Option clear cache" height="400"/></a>
 
+Data which was loaded from the Internet is cached locally on the phone so that it ispossible to display data even if not connected to the Internet. It is not much data which is kept there but sometimes a new feature (or a bug in the software) require to clear the cache. All data needs to be downloaded again. The clear operation also deletes the favorites.
+
 ### Cache cleared
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/24_CacheCleared.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/24_CacheCleared.png" alt="Cache cleared" height="400"/></a>
+
+If the cache has been cleared the app tells you how many files have been deleted and the cache size should be back to 0KB.
