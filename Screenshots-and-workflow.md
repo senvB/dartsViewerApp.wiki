@@ -54,28 +54,42 @@ When selecting a league its data will be loaded from the DSAB server. This step 
 ### League details
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/10_LeagueOverviewFull.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/10_LeagueOverviewFull.png" alt="League details" height="400"/></a>
 
-The detailed overview of a league offers multiple options. (TODO)
+The detailed overview of a league shows the selected region, the season and the league name at the top. It also presents the time when teh data was last checked and downloaded from the Internet. The ranking shown in the middle of the screen presents the current ranking of the teams. It shows the rank, the name of the team, the number of matched played so far, the number of points won so far and the current score. The screen also offers multiple options to display more information.
 
 ### League favorite
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/11_LeagueFavorite.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/11_LeagueFavorite.png" alt="League favorite" height="400"/></a>
 
+The star on the page is the favorite button. Once clicked the league is marked as a favorite. Favorites make it easy to jump directly from thel landing page to a selected league. No need to click all the region-season-league info again. If highlighted, then the league is favorited. Clicking again on the star and it is not a favorite anymore.
+
 ### League player
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/12_LeaguePlayer.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/12_LeaguePlayer.png" alt="League player" height="400"/></a>
+
+Clicking on the "Spieler" (player) butteon will guide you to the ranking of the players in this league. The player are sorted according to the DSAB rules. You can see the rank, the name, the club and the match and set score.
 
 ### League matches
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/13_LeagueMatches.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/13_LeagueMatches.png" alt="League matches" height="400"/></a>
 
+Clicking on the "Spielplan" (matches) button brings you to the oveview of all matches in this league. Each match is identified by its key consisting of "Runde" (round) and an increasing number. The home and away teams (Heim/Gast) are shown next to it. In case the match is not played yet the date and start time (Datum/Uhrzeit) are presented. If the match is already played then the result is shown (Spiele/Sätze).
+
 ### League overview - home matches
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/14_LeagueOverviewHome.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/14_LeagueOverviewHome.png" alt="League overview - home matches" height="400"/></a>
+
+Clicking on the "Heim" (home) button will show the ranking taking only home matches into account.
 
 ### League overview - away matches
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/15_LeagueOverviewAway.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/15_LeagueOverviewAway.png" alt="League overview - away matches" height="400"/></a>
 
+Clicking on the "Auswärts" (away) button will show the ranking taking only away matches into account.
+
 ### League overview - first half matches
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/16_LeagueOverviewFirstHalf.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/16_LeagueOverviewFirstHalf.png" alt="League overview - first half matches" height="400"/></a>
 
+Clicking on the "Hinrunde" (first half) button will show the ranking taking only matches into account played in the first half of the season.
+
 ### League overview - second half matches
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/17_LeagueOverviewSecondHalf.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/17_LeagueOverviewSecondHalf.png" alt="League overview - second half matches" height="400"/></a>
+
+Clicking on the "Rückrunde" (second half) button will show the ranking taking only matches into account played in the second half of the season.
 
 ### Team overview 1
 <a href="https://github.com/senvB/dartsViewerApp/blob/master/images/18_TeamOverview1.png"><img src = "https://github.com/senvB/dartsViewerApp/blob/master/images/18_TeamOverview1.png" alt="Team overview 1" height="400"/></a>
